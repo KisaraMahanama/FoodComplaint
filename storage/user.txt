@@ -1,0 +1,2 @@
+john@gmail.com,123456
+kasun@gmail.com,password

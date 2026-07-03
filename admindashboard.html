@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="blob blob1"></div>
+<div class="blob blob2"></div>
+
+<nav>
+
+    <div class="logo">
+        <h2>FCMS Admin</h2>
+    </div>
+
+
+</nav>
+
+<div class="container">
+
+<div class="dashboard-header">
+    <h1>Admin Dashboard</h1>
+
+    <a href="index.html" class="btn">
+        Logout
+    </a>
+</div>
+
+<div class="cards">
+
+    <div class="card">
+        <h3>Total Complaints</h3>
+        <p>120</p>
+    </div>
+
+    <div class="card">
+        <h3>Pending</h3>
+        <p>15</p>
+    </div>
+
+    <div class="card">
+        <h3>Resolved</h3>
+        <p>95</p>
+    </div>
+
+</div>
+
+<table>
+
+<thead>
+<tr>
+    <th>Ticket ID</th>
+    <th>Customer</th>
+    <th>Category</th>
+    <th>Current Status</th>
+    <th>Update Status</th>
+</tr>
+</thead>
+
+<tbody>
+
+<tr>
+    <td>FC101</td>
+    <td>John Silva</td>
+    <td>Food Safety</td>
+    <td><span class="status-text pending">Pending</span></td>
+    <td>
+        <select class="status-select">
+            <option selected disabled>Select Status</option>
+            <option>Pending</option>
+            <option>In Progress</option>
+            <option>Resolved</option>
+        </select>
+
+        <button class="update-btn" onclick="updateStatus(this)">Update</button>
+    </td>
+</tr>
+
+<tr>
+    <td>FC102</td>
+    <td>Nimal Perera</td>
+    <td>Packaging</td>
+    <td><span class="status-text resolved">Resolved</span></td>
+    <td>
+        <select class="status-select">
+            <option selected disabled>Select Status</option>
+            <option>Pending</option>
+            <option>In Progress</option>
+            <option>Resolved</option>
+        </select>
+
+        <button class="update-btn" onclick="updateStatus(this)">Update</button>
+    </td>
+</tr>
+
+<tr>
+    <td>FC103</td>
+    <td>Kasun Fernando</td>
+    <td>Delivery Issue</td>
+    <td><span class="status-text pending">Pending</span></td>
+    <td>
+        <select class="status-select">
+            <option selected disabled>Select Status</option>
+            <option>Pending</option>
+            <option>In Progress</option>
+            <option>Resolved</option>
+        </select>
+
+        <button class="update-btn" onclick="updateStatus(this)">Update</button>
+    </td>
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+<footer>
+    Food Complaint Management System © 2026
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
